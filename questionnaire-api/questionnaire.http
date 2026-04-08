@@ -1,0 +1,15 @@
+### Get questions
+GET http://localhost:8080/questions
+Accept: application/json
+
+### Submit answers
+POST http://localhost:8080/answers
+Content-Type: application/json
+
+[
+  {"questionId": 1, "answer": "John"},
+  {"questionId": 2, "answer": "30"},
+  {"questionId": 3, "answer": "Software Engineer"},
+  {"questionId": 4, "answer": "New York"},
+  {"questionId": 5, "answer": "Java"}
+]

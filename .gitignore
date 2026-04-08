@@ -1,0 +1,18 @@
+# Java
+questionnaire-api/target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
+
+# Node
+questionnaire-ui/node_modules/
+questionnaire-ui/dist/
+.env

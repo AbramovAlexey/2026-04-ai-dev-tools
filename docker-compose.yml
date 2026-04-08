@@ -1,0 +1,12 @@
+services:
+  backend:
+    build: ./questionnaire-api
+    ports:
+      - "8080:8080"
+
+  frontend:
+    build: ./questionnaire-ui
+    ports:
+      - "80:80"
+    depends_on:
+      - backend

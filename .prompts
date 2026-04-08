@@ -1,0 +1,19 @@
+Backend provides two APIs:
+GET /questions — returns a list of questionnaire questions (3-5 questions).
+POST /answers — accepts user responses and stores them in memory.
+techonlogies - java 21, spring 3.5.12, maven
+pls generate project in my workspace
+
+create file .http for rest client extension for vs code
+
+pls generate gitignore
+
+Frontend:
+ loads questions from the backend;
+ displays them in the HTML/JS interface;
+ sends the filled-in answers via POST /answers;
+ shows the user a "Thank you!" message after submission.
+stack - React
+pls generate
+
+thanks. now, we need docker compose file to quickly run both fornt and back
