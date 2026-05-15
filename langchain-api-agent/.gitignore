@@ -1,0 +1,22 @@
+# Python
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Claude
+.claude/
