@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "project-helper": {
+      "type": "stdio",
+      "command": "/ABSOLUTE/PATH/TO/PROJECT/.venv/bin/python",
+      "args": ["-m", "src.server"],
+      "cwd": "/ABSOLUTE/PATH/TO/PROJECT"
+    }
+  }
+}

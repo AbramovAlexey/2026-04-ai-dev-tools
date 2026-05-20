@@ -1,0 +1,26 @@
+2026-05-20 14:50:12,817 INFO __main__ Starting mcp-project-helper, ALLOWED_ROOT=/home/user/vs projects/2026-04-ai-dev-tools/sandbox
+2026-05-20 15:40:31,718 INFO __main__ Starting mcp-project-helper, ALLOWED_ROOT=/home/user/vs projects/2026-04-ai-dev-tools/sandbox
+2026-05-20 15:40:31,756 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2026-05-20 15:40:31,758 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2026-05-20 15:40:31,759 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2026-05-20 15:41:20,817 INFO __main__ Starting mcp-project-helper, ALLOWED_ROOT=/home/user/vs projects/2026-04-ai-dev-tools/sandbox
+2026-05-20 15:41:20,830 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2026-05-20 15:41:20,831 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2026-05-20 15:41:20,833 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2026-05-20 15:43:25,794 INFO __main__ Starting mcp-project-helper, ALLOWED_ROOT=/home/user/vs projects/2026-04-ai-dev-tools/sandbox
+2026-05-20 15:46:11,391 INFO mcp.server.lowlevel.server Processing request of type CallToolRequest
+2026-05-20 15:46:11,392 INFO mcp.tools search_files called query='Greeter' path='.' case_sensitive=False
+2026-05-20 15:46:11,393 INFO mcp.tools search_files status=success total=4
+2026-05-20 15:58:29,000 INFO mcp.server.lowlevel.server Processing request of type CallToolRequest
+2026-05-20 15:58:29,000 INFO mcp.tools list_symbols called file_path='sample.py'
+2026-05-20 15:58:29,001 INFO mcp.tools list_symbols status=success total=5
+2026-05-20 15:58:55,802 INFO mcp.server.lowlevel.server Processing request of type CallToolRequest
+2026-05-20 15:58:55,805 INFO mcp.tools run_tests called test_path='.'
+2026-05-20 15:58:56,262 INFO mcp.tools run_tests status=success exit_code=5 duration=0.46s
+2026-05-20 16:00:29,282 INFO mcp.server.lowlevel.server Processing request of type CallToolRequest
+2026-05-20 16:00:29,283 INFO mcp.tools search_files called query='hello' path='.' case_sensitive=False
+2026-05-20 16:00:29,284 INFO mcp.tools search_files status=success total=2
+2026-05-20 16:02:16,695 INFO __main__ Starting mcp-project-helper, ALLOWED_ROOT=/home/user/vs projects/2026-04-ai-dev-tools/sandbox
+2026-05-20 16:02:16,711 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2026-05-20 16:02:16,712 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2026-05-20 16:02:16,714 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest

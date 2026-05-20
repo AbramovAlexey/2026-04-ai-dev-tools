@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mcp-project-helper"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp",
+    "python-dotenv",
+]
+
+[project.scripts]
+mcp-project-helper = "src.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
